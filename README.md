@@ -29,7 +29,7 @@ I completed a six-month **Backend & DevOps internship at inwi**, working across 
 | Inception of Things | A 42 infrastructure lab for K3s cluster provisioning, host-based ingress and Argo CD GitOps. |
 | CRM demo | A Spring Boot and PostgreSQL application with database migrations and a Docker Compose stack. |
 | C++ IRC server | A collaborative 42 project that handles TCP clients and IRC channel commands in one event loop. |
-| Libft | A C static library covering memory operations, strings, conversion and linked lists. [View the source](https://github.com/phasmohole99/libft) |
+| Libft | A C static library covering memory operations, strings, conversion and file-descriptor output. [View the source](https://github.com/phasmohole99/libft) |
 
 ## Technical focus
 
