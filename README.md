@@ -1,3 +1,5 @@
+![Infrastructure banner showing a terminal connected to an API and database](./assets/infrastructure-banner.png)
+
 # phasmohole99
 
 **Infrastructure &amp; Backend Engineering** · DevOps · Systems Programming
