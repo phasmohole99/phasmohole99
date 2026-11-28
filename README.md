@@ -29,7 +29,10 @@
 ├─◇ IRC Server
 ├─◇ Inception
 ├─◇ ft_transcendence
-└─◇ Inception of Things</pre></td>
+├─◇ Inception of Things
+├─◇ music-room
+├─◇ cloud-1
+└─◇ hypertube</pre></td>
 <td valign="top"><pre>├─◇ CRM Demo
 ├─◇ ORION Desktop
 ├─◇ Discord News Review Bot
