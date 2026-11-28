@@ -34,7 +34,7 @@
 ├─◇ cloud-1
 └─◇ hypertube</pre></td>
 <td valign="top"><pre>├─◇ CRM Demo
-├─◇ ORION Desktop
+├─◇ ORION Multiplatform [TUI, Desktop App, Web App]
 ├─◇ Discord News Review Bot
 ├─◇ Rust/Python Event Engine
 └─◇ Engineering Portfolio</pre></td>
