@@ -1,4 +1,3 @@
-![Animated infrastructure banner from a 2D diagram to a 3D system controlled by a robotic hand](./assets/infrastructure-banner.gif)
 
 # phasmohole99
 
