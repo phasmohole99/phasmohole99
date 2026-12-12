@@ -38,7 +38,9 @@
 ├─◇ ORION Multiplatform [TUI, Desktop App, Web App]
 ├─◇ Discord News Review Bot
 ├─◇ Rust/Python Event Engine
-└─◇ Engineering Portfolio</pre></td>
+└─◇ Engineering Portfolio
+└─◇ ModelOps
+└─◇ infraPilot</pre></td>
 </tr>
 </tbody>
 </table>
